@@ -1,0 +1,8 @@
+--laplace_path
+/home/joao/auger/PhD/codes/experiments/laplace_undersample_epos_outer_2025-10-13-15-03
+--ensemble_path
+/home/joao/auger/PhD/codes/experiments/ensemble_undersample_epos_outer_2025-10-13-14-55
+--posterior_path
+/home/joao/auger/PhD/codes/experiments/posterior_undersample_epos_outer_2025-10-13-14-58
+--results_path
+/home/joao/auger/PhD/codes/results/graphs

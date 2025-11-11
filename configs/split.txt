@@ -1,0 +1,10 @@
+--first_path
+/home/joao/auger/PhD/data/iterim/EPOSLHC_R/CORSIKA78010/FLUKA/EPOSLHC_R_dataset.parquet
+--second_path
+/home/joao/auger/PhD/data/iterim/SibyllStar/CORSIKA77420/FLUKAINFN/SibyllStar_dataset.parquet
+--output_path
+/home/joao/auger/PhD/momentaneo
+--train_pctg
+0.8
+--val_pctg
+0.1
